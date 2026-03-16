@@ -1,0 +1,13 @@
+body{
+  font-family: Arial;
+  background: #111;
+  color: white;
+  margin: 40px;
+}
+
+.project-card{
+  background: #1c1c1c;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
