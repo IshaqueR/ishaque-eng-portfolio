@@ -14,14 +14,40 @@
 <section id="projects">
 
 <div class="project-card">
-  <h2>Robot Pathfinding AI</h2>
-  <p>Autonomous robot navigation using A* algorithm.</p>
+  <div class="card-left">
+  <h2>Playfair Cipher Algorithm</h2>
+  <p>A classical encryption technique that encrypts pairs of letters using a 5x5 matrix generated from a keyword.</p>
 
-  <a href="university-projects/cryptograqphy-and-network-security/1-playfair-cipher-image-encryption/CODE/demo.html">Run Demo</a>
-  <a href="https://github.com/yourname/project">View Code</a>
+  <div id="playfair-demo">
+    <h3>Interactive Demo</h3>
+    <label for="key">Key:</label>
+    <input type="text" id="key" placeholder="Enter keyword (e.g., lizard)" value="lizard"><br><br>
+    
+    <label for="plaintext">Plaintext:</label>
+    <input type="text" id="plaintext" placeholder="Enter message (e.g., meet me at noon)" value="meet me at noon"><br><br>
+    
+    <button id="encrypt-btn">Encrypt</button>
+    <button id="decrypt-btn">Decrypt</button><br><br>
+    
+    <label>Ciphertext:</label>
+    <input type="text" id="ciphertext" readonly><br><br>
+    
+    <label>Decrypted:</label>
+    <input type="text" id="decrypted" readonly><br><br>
+    
+    <h4>Encryption Matrix:</h4>
+    <div id="matrix"></div>
+  </div>
+
+  <a href="university-projects/cryptography-and-network-security/1-playfair-cipher-image-encryption/CODE/Playfair_Cipher.py">View Python Code</a>
 </div>
 
+<div class="card-right">
+  <h3>Got some image here</h3>
+</div>
+</div>
 </section>
 
+<script src="script.js"></script>
 </body>
 </html>
